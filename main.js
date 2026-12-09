@@ -40,3 +40,13 @@ scalelink.addEventListener('animationend', scaleAnimate)
 
 
 
+const andlink = document.querySelector('a[href="#and"]')
+
+andlink.addEventListener('click', andanimate)
+
+function andanimate() {
+  andlink.classList.toggle('translate')
+}
+
+andlink.addEventListener('animationend', andanimate);
+

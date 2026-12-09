@@ -121,4 +121,30 @@ a[href="#frontend"] {
   }
 }
 
+a[href="#and"] {
+  translate: 0;
+
+  &.translate {
+    animation-name: translate;
+    animation-duration: 0.5s;
+    animation-iteration-count: 1;
+    animation-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+  }
+}
+
+@keyframes translate {
+
+  20% {
+    translate: 0 -50%;
+  }
+
+  80% {
+    translate: 0 50%;
+  }
+
+  100% {
+    translate: 0;
+  }
+}
+
 }
