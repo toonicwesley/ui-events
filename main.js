@@ -61,3 +61,14 @@ function shakeanimate() {
 shakelink.addEventListener('animationend', shakeanimate);
 
 
+const colorlink = document.querySelector('a[href="#sprint-5"]')
+
+colorlink.addEventListener('focus', coloranimate)
+
+function coloranimate() {
+  colorlink.classList.toggle('colorchange')
+}
+
+colorlink.addEventListener('animationend', coloranimate)
+
+

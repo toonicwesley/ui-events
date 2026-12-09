@@ -172,4 +172,14 @@ a[href="#development"] {
   }
 }
 
+a[href="#sprint-5"].colorchange {
+  animation-name: colorchnge;
+  animation-duration: 1s;
+  animation-iteration-count: 1;
+}
+
+@keyframes colorchnge {
+  100% {
+    background-color: #9d7beb;
+  }
 }
