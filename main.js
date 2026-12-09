@@ -27,9 +27,16 @@ designLink.addEventListener('animationend', jumpHandler)
 
 // Stap 1: querySelector
 // let scaleLink = document.querySelector...
-
+const scalelink = document.querySelector('a[href="#frontend"]')
 // Stap 2: addEventListener
 // scaleLink.addEventListener...
-
+scalelink.addEventListener('click', scaleAnimate)
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
+function scaleAnimate() {
+  scalelink.classList.toggle('scale');
+}
 // scaleLink.classList.toggle...
+scalelink.addEventListener('animationend', scaleAnimate)
+
+
+
