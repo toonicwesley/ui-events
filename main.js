@@ -50,3 +50,14 @@ function andanimate() {
 
 andlink.addEventListener('animationend', andanimate);
 
+const shakelink = document.querySelector('a[href="#development"]')
+
+shakelink.addEventListener('dblclick', shakeanimate)
+
+function shakeanimate() {
+  shakelink.classList.toggle('shake')
+}
+
+shakelink.addEventListener('animationend', shakeanimate);
+
+

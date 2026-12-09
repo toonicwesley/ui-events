@@ -147,4 +147,29 @@ a[href="#and"] {
   }
 }
 
+a[href="#development"] {
+  translate: 0;
+
+  &.shake {
+    animation-name: shake;
+    animation-duration: 0.1s;
+    animation-iteration-count: 6;
+    animation-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+  }
+}
+
+@keyframes shake {
+  20% {
+    translate: -10%;
+  }
+
+  80% {
+    translate: 10%;
+  }
+
+  100% {
+    translate: 0;
+  }
+}
+
 }
